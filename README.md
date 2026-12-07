@@ -12,21 +12,6 @@ The Online Shopping Application is a web-based platform designed to provide cust
 5. **Order Management:** Users can place orders and track their order status.
 6. **Admin Dashboard:** Administrators can manage products, users, and orders.
 
-## Project Modules
-
-- User Management
-- Product Management
-- Shopping Cart
-- Payment Processing
-- Order Management
-- Admin Panel
-
-## Technologies Used
-
-- Frontend: HTML, CSS, JavaScript
-- Backend: Node.js
-- Database: MongoDB
-
 ## Project Version
 Version 1.0 - Online Shopping
 
