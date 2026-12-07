@@ -29,3 +29,24 @@ The Online Shopping Application is a web-based platform designed to provide cust
 
 ## Project Version
 Version 1.0 - Online Shopping
+
+## User Registration Module
+
+The User Registration module allows new customers to create an account on the Online Shopping Application.
+
+### Features
+
+1. User registration using name, email, and password.
+2. Email validation to ensure valid email addresses.
+3. Password confirmation during registration.
+4. Secure password storage.
+5. Error messages for invalid registration details.
+6. Successful registration confirmation.
+
+### Registration Workflow
+
+1. User opens the registration page.
+2. User enters personal details.
+3. System validates the entered information.
+4. System creates a new user account.
+5. User receives registration confirmation.
